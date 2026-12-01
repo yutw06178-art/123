@@ -131,3 +131,6 @@ body{background:#f5f8ff;color:#171b26}
 .nav nav a.is-active:before{opacity:1;transform:scale(1)}
 @media(max-width:800px){.nav nav a{padding:8px 9px}}
 @media(max-width:480px){.nav nav a{padding:7px 7px}}
+
+.resume-download{color:#6d716a;transition:color .2s}.resume-download b{font:12px var(--mono);margin-left:6px}.resume-download:hover{color:#879b5e}
+@media(max-width:600px){.site-footer{flex-wrap:wrap;gap:14px;padding-top:18px;padding-bottom:18px;height:auto}.site-footer .wordmark{order:0}.site-footer>span{order:2;width:100%}.site-footer .resume-download{margin-left:auto}}
