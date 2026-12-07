@@ -60,3 +60,11 @@ if('IntersectionObserver' in window&&!window.matchMedia('(prefers-reduced-motion
   nav.querySelectorAll('nav a[href^="#"]').forEach(link => link.addEventListener('click', () => requestAnimationFrame(update)));
   requestUpdate();
 })();
+
+document.querySelectorAll('#motion video').forEach(player => {
+  player.addEventListener('play', () => {
+    document.querySelectorAll('#motion video').forEach(other => {
+      if (other !== player) other.pause();
+    });
+  });
+});
