@@ -1,0 +1,212 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>俞文涛作品集 · 完整版</title><base href="../../"><link rel="stylesheet" href="style.css"><style>
+@page { size: A4 landscape; margin: 0; }
+:root { --sans:'Microsoft YaHei',Arial,sans-serif; --mono:Consolas,'Microsoft YaHei',monospace; }
+html { scroll-behavior:auto; }
+body.pdf-export { margin:0; width:297mm; background:#f5f8ff; font-family:var(--sans); }
+*,*::before,*::after { animation:none!important; transition:none!important; -webkit-print-color-adjust:exact!important; print-color-adjust:exact!important; }
+.sheet { width:297mm; height:210mm; padding:10mm 12mm 13mm; position:relative; overflow:hidden; break-after:page; background:#f5f8ff; }
+.sheet:last-child { break-after:auto; }
+.sheet .section-wrap { max-width:none; width:100%; margin:0; padding-left:0; padding-right:0; }
+.reveal { opacity:1!important; transform:none!important; }
+.pdf-footer { position:absolute; left:12mm; right:12mm; bottom:5mm; display:flex; justify-content:space-between; border-top:1px solid rgba(180,199,229,.42); padding-top:8px; color:#71809a; font:9px var(--mono); letter-spacing:.05em; }
+.pdf-page-head { height:48px; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid var(--line); color:#71809a; font-size:12px; }
+.pdf-page-head .wordmark { color:var(--ink); }
+.sheet .nav { position:relative; top:0; width:100%; margin:0; height:54px; padding:0 22px; }
+.sheet.cover { min-height:0; }
+.cover .topbar { position:relative; top:0; left:0; transform:none; width:100%; margin:0; height:54px; padding:0 20px; }
+.cover .top-note { font-size:8px; }
+.cover .landing-main { min-height:0; height:565px; padding:24px 0 0; gap:30px; }
+.cover .landing-copy { position:relative; }
+.cover h1 { font-size:78px; margin:28px 0 22px; }
+.cover .lead { font-size:12px; line-height:2; }
+.cover .art-stage { height:445px; min-height:0; border-top-right-radius:100px; }
+.cover .orb-a { width:280px; height:280px; left:19%; }
+.cover .orb-b { width:170px; height:170px; }
+.cover .landing-foot { position:static; margin-top:28px; font-size:8px; }
+.cover .discover { bottom:0; right:0; position:relative; display:inline-flex; writing-mode:horizontal-tb; grid-column:1/-1; justify-self:end; }
+.cover .landing-footer { height:36px; padding:0; font-size:7px; position:absolute; bottom:50px; left:12mm; right:12mm; }
+.hero-page .hero { min-height:0; height:600px; padding-top:35px; padding-bottom:20px; }
+.hero-page .hero h1 { font-size:68px; }
+.hero-page .hero-visual { height:410px; }
+.hero-page .hero-stats { margin-top:38px; }
+.about-page .about { padding-top:62px; padding-bottom:0; }
+.about-page #about .about-grid { margin-top:38px; padding:44px; }
+.about-page #about .about-identity h2 { font-size:64px; }
+.about-page #about .about-introduction p { font-size:15px; }
+.work-page #work { padding-top:30px; padding-bottom:0; }
+.work-page #work h2 { font-size:58px; }
+.pdf-video-poster { display:block; width:100%; height:205px; background:#171b26; border-radius:14px; overflow:hidden; }
+.pdf-video-poster img { display:block; width:100%; height:100%; object-fit:contain; }
+.pdf-video-action { display:flex; justify-content:space-between; margin:16px 0 12px; font-size:12px; color:#3279ec; }
+.pdf-video-action>span { color:#71809a; }
+.work-page .motion-grid h3 { margin-top:12px; }
+.pdf-attachment-note,.pdf-resume-note { margin:26px 0 0; padding:16px 20px; border:1px solid var(--line); border-radius:14px; background:rgba(255,255,255,.6); color:#64748b; font-size:12px; line-height:1.8; }
+.approach-page .approach { padding-top:20px; padding-bottom:0; }
+.approach-page .section-heading { padding:28px 0; }
+.approach-page .section-heading h2 { font-size:40px; }
+.approach-page .section-heading p { font-size:11px; }
+.approach-page .strength { min-height:245px; padding:20px 16px; }
+.approach-page .strength-icon { margin:16px 0; }
+.approach-page .strength h3 { font-size:15px; }
+.approach-page .strength p { font-size:10.5px; }
+.approach-page .strength-meta { left:16px; right:8px; font-size:7px; }
+.approach-page #approach .tool-strip { margin-top:22px; }
+.approach-page #approach .tool-strip>span { margin-bottom:12px; }
+.approach-page #approach .tool-logo-list { gap:8px; }
+.approach-page #approach .tool-logo-list li { min-height:88px; padding:10px 4px; flex-direction:column; gap:8px; border-radius:16px; }
+.approach-page #approach .tool-logo-list img { width:36px; height:36px; }
+.approach-page .tool-logo-list small { color:#506789; font-size:8px; text-align:center; }
+.approach-page #approach .tool-more { margin-top:12px; }
+.approach-page .tool-more .pill-button { padding:10px 20px; }
+.contact-page .contact { padding-top:42px; padding-bottom:0; }
+.contact-page .contact-inner { min-height:430px; }
+.contact-page .site-footer { max-width:none; padding:0; height:70px; }
+.contact-page .pdf-resume-note { margin-top:0; padding:10px 16px; }
+.drama-text-page .drama-intro h1 { margin:26px 0 16px; font-size:56px; }
+.drama-text-page .drama-intro>p { font-size:13px; }
+.drama-text-page .drama-process { margin:20px 0 30px; padding:10px 0; max-width:100%; }
+.drama-text-page .drama-steps { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px 50px; }
+.drama-text-page .drama-steps li { padding-left:10px; padding-bottom:0; }
+.drama-text-page .drama-steps h2 { font-size:22px; margin-bottom:10px; }
+.drama-text-page .drama-steps p { font-size:13px; line-height:1.95; }
+.pdf-production-images { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:22px; align-items:start; margin-top:48px; }
+.pdf-production-images .drama-figure { width:100%; padding:8px; }
+.pdf-production-images .drama-figure img { max-height:385px; object-fit:contain; background:#fff; }
+.pdf-production-images .drama-figure figcaption { padding:12px 4px 6px; font-size:11px; }
+.drama-images-page .drama-return { margin:28px 0 0; padding-top:20px; }
+.drama-images-page .site-footer { max-width:none; margin-top:10px; padding:0; height:40px; }
+.usage-image-page .usage-figure { margin:22px 0 0; padding:12px; border-radius:20px; height:580px; display:flex; flex-direction:column; }
+.usage-image-page .usage-figure>a { flex:1; min-height:0; display:flex; align-items:center; justify-content:center; }
+.usage-image-page .usage-figure img { max-width:100%; width:auto; max-height:100%; height:auto; object-fit:contain; }
+.usage-image-page .usage-figure figcaption { padding:12px 4px 4px; flex-shrink:0; }
+.usage-first-page .usage-intro h1 { margin:20px 0 12px; font-size:48px; }
+.usage-first-page .usage-intro p { margin-bottom:0; font-size:12px; }
+.usage-first-page .usage-figure { height:440px; margin-top:20px; }
+.usage-image-page .usage-return { margin:12px 0 0; padding-top:10px; }
+.usage-image-page .usage-return .pill-button { padding:9px 18px; font-size:11px; }
+.usage-image-page .site-footer { height:28px; padding:0; margin-top:0; }
+
+.approach-page .approach { padding-top:12px; }
+.approach-page .section-heading { padding:14px 0; }
+.approach-page .section-heading h2 { font-size:36px; }
+.approach-page .strength { min-height:220px; padding:16px; }
+.approach-page .strength-icon { margin:10px 0; font-size:28px; }
+.approach-page #approach .tool-strip { margin-top:18px; }
+.approach-page #approach .tool-strip>span { margin-bottom:10px; }
+.approach-page #approach .tool-logo-list li { min-height:76px; padding:8px 3px; gap:6px; }
+.approach-page #approach .tool-logo-list img { width:32px; height:32px; }
+.approach-page #approach .tool-more { margin-top:8px; }
+.approach-page .tool-more .pill-button { padding:8px 18px; }
+.pdf-production-images .drama-editing-figure { grid-column:auto; justify-self:stretch; }
+#pdf-usage-5 .usage-figure { height:480px; }
+
+.cover .landing-main { grid-template-columns:minmax(0,1fr) minmax(0,1fr); }
+.cover .top-note { display:inline; }
+.cover .landing-footer span { display:inline!important; }
+.hero-page .hero { grid-template-columns:minmax(0,1fr) minmax(0,1fr); }
+.sheet .nav-cta { display:inline-flex; }
+.sheet .nav nav { gap:24px; }
+.sheet .nav nav a { font-size:12px; padding:8px 12px; }
+.about-page #about .about-grid { grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); gap:44px; }
+.approach-page .section-heading { display:flex; align-items:end; justify-content:space-between; }
+.approach-page .section-heading p { margin:0; }
+.approach-page .strength-grid { grid-template-columns:repeat(4,minmax(0,1fr)); }
+.approach-page #approach .tool-logo-list { grid-template-columns:repeat(10,minmax(0,1fr)); }
+.sheet .site-footer>span { display:inline; }
+
+.work-page #work { padding:14px 0 0; }
+.work-page #work .work-heading { margin:10px 0 16px; }
+.work-page #work h2 { font-size:44px; margin:0; }
+.work-page .motion-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px 26px; }
+.work-page .pdf-video-poster { height:160px; }
+.work-page .motion-grid h3 { margin:4px 0 0; padding-bottom:6px; font-size:16px; }
+.work-page .pdf-video-action { margin:6px 0 0; }
+.work-page .pdf-attachment-note { margin-top:14px; padding:8px 14px; }
+.gallery-end .usage-figure { height:480px; }
+.usage-image-page .usage-figure figcaption { font-size:14px; }
+</style></head><body class="pdf-export"><section class="sheet cover landing" id="pdf-cover" data-title="视觉入口"><header class="topbar"><a class="wordmark" href="#pdf-cover">WT<span>®</span></a><span class="top-note">INDEPENDENT CREATIVE PRACTICE <i>·</i> 2026</span><a href="#pdf-hero" class="top-link">进入作品集 <b>↗</b></a></header><main class="landing-main"><div class="landing-copy"><div class="eyebrow"><span class="live-dot"></span> OPEN TO COLLABORATION <span class="mono">FUZHOU · CN</span></div><h1>让想象，<br><span>成为可见。</span></h1><p class="lead">我是俞文涛，一名探索 AI 与视觉表达边界的设计师。<br>把灵感、技术与真实需求，编织成有温度的作品。</p><a href="#pdf-hero" class="pill-button">探索我的作品集 <span>↗</span></a><div class="landing-foot"><span>SCROLL TO DISCOVER</span><span class="scroll-line"></span><span>01 — 02</span></div></div><div class="art-stage" aria-label="抽象的 AI 视觉艺术作品"><div class="art-meta">GENERATIVE STUDY&nbsp; / &nbsp;001<br>FORM × FLUIDITY</div><div class="orb orb-a"></div><div class="orb orb-b"></div><div class="ribbon"></div><div class="art-ring"></div><div class="art-cross">✳</div><div class="art-caption">A study in<br><b>soft systems.</b></div><div class="art-index">WT—01</div></div><a class="discover" href="#pdf-hero"><span>VIEW PORTFOLIO</span><span class="discover-arrow">↓</span></a></main><footer class="landing-footer"><span>© 2026 YU WENTAO</span><span>DESIGNING AT THE INTERSECTION OF AI & CULTURE</span><span>SCROLL / CLICK TO ENTER</span></footer><div class="pdf-footer"><span>俞文涛 / 作品集</span><span>01 / 16</span></div></section>
+<section class="sheet portfolio-page hero-page" id="pdf-hero" data-title="作品集"><header class="nav"><a class="wordmark" href="#pdf-cover">WT<span>®</span></a><nav><a href="#pdf-about">关于</a><a href="#pdf-work">作品</a><a href="#pdf-approach">优势</a><a href="#pdf-contact">联系</a></nav><a class="nav-cta" href="mailto:19105900905@163.com">一起聊聊 <b>↗</b></a></header><section class="hero section-wrap"><div class="hero-text"><div class="eyebrow"><span class="live-dot"></span> AI VISUAL DESIGNER <span class="mono">2026 / PORTFOLIO</span></div><h1>让技术拥有<br>触感与<span class="accent">想象力。</span></h1><p>连接 AI、视觉与真实需求。<br>我用设计把复杂的信息，转化为清晰而有感染力的体验。</p><div class="hero-actions"><a class="pill-button" href="#pdf-work">浏览影像作品 <span>↓</span></a><a class="text-link" href="#pdf-about">认识我 <span>↗</span></a></div><div class="hero-stats"><div><strong>90<span>%+</span></strong><small>AI 分析复核一致率</small></div><div><strong>200<span>+</span></strong><small>作品集累计浏览</small></div><div><strong>50<span>w+</span></strong><small>单条视频播放</small></div></div></div><div class="hero-visual"><div class="visual-tag">VISUAL EXPERIMENT / 01</div><div class="visual-glow"></div><div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div><div class="visual-object"><div class="object-core"></div></div><div class="visual-grid"></div><span class="visual-label">HUMAN × MACHINE</span><span class="visual-number">01—04</span></div></section><div class="pdf-footer"><span>俞文涛 / 作品集</span><span>02 / 16</span></div></section>
+<section class="sheet portfolio-page about-page" id="pdf-about" data-title="关于我"><div class="pdf-page-head"><a class="wordmark" href="#pdf-cover">WT<span>®</span></a><span>关于我</span></div><section id="about" class="about section-wrap" aria-labelledby="about-name">
+  <div class="section-label"><span>01 / 关于我</span><span>PROFILE</span></div>
+  <div class="about-grid">
+    <div class="about-identity">
+      <p class="about-greeting">你好，我是</p>
+      <h2 id="about-name">俞文涛</h2>
+      <p class="about-focus">专注 <strong>AI 短剧创作</strong><br>与 <strong>AI Agent 工作流应用</strong></p>
+    </div>
+    <div class="about-introduction">
+      <p>我用 AI 探索故事的视觉表达，从故事构思、剧本与分镜，到画面生成、剪辑与声音设计，关注人物、情绪与叙事节奏，让想象成为有感染力的短剧作品。</p>
+      <p>我也探索 AI Agent 在实际工作中的应用，将任务拆解、资料整理与内容生成串联成可复用的工作流，让创作与日常工作更高效，让想法更顺畅地走向交付。</p>
+    </div>
+  </div>
+</section><div class="pdf-footer"><span>俞文涛 / 作品集</span><span>03 / 16</span></div></section>
+<section class="sheet portfolio-page work-page" id="pdf-work" data-title="AI 影像作品"><div class="pdf-page-head"><a class="wordmark" href="#pdf-cover">WT<span>®</span></a><span>AI 影像作品</span></div><section id="work" class="work section-wrap" aria-labelledby="motion">
+  <div class="section-label"><span>02 / 作品</span><span>GENERATIVE MOTION · 01—04</span></div>
+  <div class="work-heading">
+    <h2 id="motion">AI 影像作品<span>·</span></h2>
+    <a class="work-details-link" href="#pdf-drama">制作详情 <span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="motion-grid"><article><a class="pdf-video-poster" href="https://pdf-export.local/attachment/video-1.mp4"><img src="tmp/pdfs/video-1.jpg" alt="Motion Study 01 视频预览"></a><p class="pdf-video-action"><a href="https://pdf-export.local/attachment/video-1.mp4">打开原视频 <span>↗</span></a><span>10 秒</span></p><h3>Motion Study 01</h3></article><article><a class="pdf-video-poster" href="https://pdf-export.local/attachment/video-2.mp4"><img src="tmp/pdfs/video-2.jpg" alt="Motion Study 02 视频预览"></a><p class="pdf-video-action"><a href="https://pdf-export.local/attachment/video-2.mp4">打开原视频 <span>↗</span></a><span>10 秒</span></p><h3>Motion Study 02</h3></article><article><a class="pdf-video-poster" href="https://pdf-export.local/attachment/video-3.mp4"><img src="tmp/pdfs/video-3.jpg" alt="Motion Study 03 视频预览"></a><p class="pdf-video-action"><a href="https://pdf-export.local/attachment/video-3.mp4">打开原视频 <span>↗</span></a><span>15.08 秒</span></p><h3>Motion Study 03</h3></article><article><a class="pdf-video-poster" href="https://pdf-export.local/attachment/video-4.mp4"><img src="motion/4-poster.jpg" alt="Motion Study 04 视频预览"></a><p class="pdf-video-action"><a href="https://pdf-export.local/attachment/video-4.mp4">打开原视频 ↗</a><span>40.15 秒</span></p><h3>Motion Study 04 <a class="study-details" href="#pdf-study-04">查看分镜 ↗</a></h3></article></div>
+</section><p class="pdf-attachment-note">四个原视频已收入 PDF 附件。可在支持附件的阅读器中点击“打开原视频”查看。</p><div class="pdf-footer"><span>俞文涛 / 作品集</span><span>04 / 16</span></div></section>
+<section class="sheet portfolio-page approach-page" id="pdf-approach" data-title="我的优势与工具"><div class="pdf-page-head"><a class="wordmark" href="#pdf-cover">WT<span>®</span></a><span>我的优势与工具</span></div><section id="approach" class="approach section-wrap"><div class="section-label"><span>03 / 我的优势</span><span>WHAT I BRING</span></div><div class="section-heading"><h2>好奇心驱动，<br>把事情做完整。</h2><p>从发现问题到交付结果，<br>保持判断、协作与持续打磨。</p></div><div class="strength-grid"><article class="strength"><span class="strength-no">01</span><div class="strength-icon">✳</div><h3>让 AI 协作有章法</h3><p>熟悉提示词设计、模型调用与输出校验。把“大模型初筛 + 人工抽样复核”融入流程，让速度与可信度同时成立。</p><span class="strength-meta">PROMPT / REVIEW / ITERATE</span></article><article class="strength"><span class="strength-no">02</span><div class="strength-icon">⌁</div><h3>把信息转成视觉</h3><p>具备 PS、CAD、剪映与 PR 实操经验，能够从内容策略延伸到图文、短视频与页面表达。</p><span class="strength-meta">VISUAL / STORY / CRAFT</span></article><article class="strength"><span class="strength-no">03</span><div class="strength-icon">↗</div><h3>从目标走到落地</h3><p>做过电商内容运营、企业调研、数据分析与网站开发。关注用户、指标与执行细节，让方案真正上线。</p><span class="strength-meta">INSIGHT / EXECUTION / IMPACT</span></article><article class="strength"><span class="strength-no">04</span><div class="strength-icon">◎</div><h3>在协作中持续推进</h3><p>能主动对接不同角色、梳理节奏并跟进结果。适应新业务快，遇到复杂任务也能保持细致与可靠。</p><span class="strength-meta">COMMUNICATION / OWNERSHIP</span></article></div><div class="tool-strip">
+  <span>TOOLS &amp; SKILLS</span>
+  <ul class="tool-logo-list" aria-label="常用应用">
+    <li title="DeepSeek"><img src="assets/apps/deepseek.svg" alt="DeepSeek" width="52" height="52" loading="eager" decoding="async"><small>DeepSeek</small></li>
+    <li title="ChatGPT"><img src="assets/apps/chatgpt.svg" alt="ChatGPT" width="52" height="52" loading="eager" decoding="async"><small>ChatGPT</small></li>
+    <li title="Gemini"><img src="assets/apps/gemini.svg" alt="Gemini" width="52" height="52" loading="eager" decoding="async"><small>Gemini</small></li>
+    <li title="Adobe Photoshop"><img src="assets/apps/photoshop.svg" alt="Adobe Photoshop" width="52" height="52" loading="eager" decoding="async"><small>Adobe Photoshop</small></li>
+    <li title="AutoCAD"><img src="assets/apps/autocad.svg" alt="AutoCAD" width="52" height="52" loading="eager" decoding="async"><small>AutoCAD</small></li>
+    <li title="Adobe Premiere Pro"><img src="assets/apps/premiere.svg" alt="Adobe Premiere Pro" width="52" height="52" loading="eager" decoding="async"><small>Adobe Premiere Pro</small></li>
+    <li title="剪映"><img src="assets/apps/capcut.svg" alt="剪映" width="52" height="52" loading="eager" decoding="async"><small>剪映</small></li>
+    <li title="GitHub"><img src="assets/apps/github.svg" alt="GitHub" width="52" height="52" loading="eager" decoding="async"><small>GitHub</small></li>
+    <li title="即梦"><img src="assets/apps/dreamina.svg" alt="即梦" width="52" height="52" loading="eager" decoding="async"><small>即梦</small></li>
+    <li title="Microsoft Excel"><img src="assets/apps/excel.svg" alt="Microsoft Excel" width="52" height="52" loading="eager" decoding="async"><small>Microsoft Excel</small></li>
+  </ul>
+  <div class="tool-more">
+    <a class="pill-button" href="#pdf-usage-0">更多 <span aria-hidden="true">↗</span></a>
+  </div>
+</div></section><div class="pdf-footer"><span>俞文涛 / 作品集</span><span>05 / 16</span></div></section>
+<section class="sheet portfolio-page contact-page" id="pdf-contact" data-title="联系与简历"><div class="pdf-page-head"><a class="wordmark" href="#pdf-cover">WT<span>®</span></a><span>联系与简历</span></div><section id="contact" class="contact section-wrap"><div class="contact-inner"><div class="contact-top"><span>04 / 开始对话</span><span class="mono">AVAILABLE FOR OPPORTUNITIES</span></div><p class="contact-kicker">有一个好点子？</p><h2>让我们一起，<br>把它变成<span>作品。</span></h2><a class="contact-mail" href="mailto:19105900905@163.com">19105900905@163.com <b>↗</b></a><div class="contact-bottom"><span>期待交流 AI 视觉、内容创作与数字体验</span><span>福州 · 中国</span></div></div></section><footer class="site-footer"><a class="wordmark" href="#pdf-cover">WT<span>®</span></a><span>© 2026 YU WENTAO · AI VISUAL DESIGNER</span><a class="resume-download" href="https://pdf-export.local/attachment/resume.docx">下载简历 Word <b>↓</b></a><a href="#pdf-hero">回到顶部 ↑</a></footer><p class="pdf-resume-note">最新版 Word 简历已收入 PDF 附件，可点击“下载简历 Word”打开。</p><div class="pdf-footer"><span>俞文涛 / 作品集</span><span>06 / 16</span></div></section>
+<section class="sheet short-drama-page drama-text-page" id="pdf-drama" data-title="AI 短剧制作"><header class="nav drama-nav">
+    <a class="wordmark" href="#pdf-cover" aria-label="俞文涛首页">WT<span>®</span></a>
+    <a class="drama-back" href="#pdf-work"><span aria-hidden="true">←</span> 返回作品</a>
+  </header><section class="drama-intro" aria-labelledby="drama-title">
+      <div class="section-label"><span>作品 / 制作详情</span><span>CREATIVE PROCESS</span></div>
+      <h1 id="drama-title">AI 短剧<span>制作</span></h1>
+      <p>用 AI 辅助剧本与分镜创作，再通过视频模型生成镜头片段，<br>最后完成剪辑、声音与字幕，串联一部短剧的制作过程。</p>
+      <nav class="drama-process" aria-label="制作流程">
+        <a href="#script">剧本创作</a>
+        <a href="#storyboard">生成分镜</a>
+        <a href="#generation">片段生成</a>
+        <a href="#editing">后期剪辑</a>
+      </nav>
+    </section><section class="drama-workflow" aria-label="短剧制作的四个步骤">
+        <ol class="drama-steps">
+          <li id="script">
+            <h2>剧本创作</h2>
+            <p>从故事主题、人物关系与核心冲突出发，借助 AI 整理故事梗概、人物设定和对白。再调整情节推进与情绪转折，让短剧拥有清晰的开场、发展与结尾。</p>
+          </li>
+          <li id="storyboard">
+            <h2>生成分镜</h2>
+            <p>将剧本拆解为具体镜头，明确每个镜头的时长、景别、人物动作和声音设计。结合角色与场景参考生成分镜画面，统一人物外观、光线与整体视觉风格。</p>
+          </li>
+          <li id="generation">
+            <h2>利用视频模型生成片段</h2>
+            <p>以分镜画面和镜头描述为基础，补充动作、运镜与氛围提示，利用视频模型逐镜头生成片段。反复筛选和调整，关注人物一致性、动作自然度与镜头之间的衔接。</p>
+          </li>
+          <li id="editing">
+            <h2>后期剪辑</h2>
+            <p>把生成片段导入剪辑工具，按照故事顺序组织镜头，调整时长、节奏与转场。再加入对白、音效、音乐和字幕，统一画面色彩，完成检查与成片导出。</p>
+          </li>
+        </ol>
+      </section><div class="pdf-footer"><span>俞文涛 / 作品集</span><span>07 / 16</span></div></section>
+<section class="sheet usage-details-page usage-image-page" id="pdf-drama-images" data-title="AI 短剧制作 / 剧本与分镜草稿 ·《奶蛙的圣诞礼物》"><div class="pdf-page-head"><a class="wordmark" href="#pdf-cover">WT<span>®</span></a><span>AI 短剧制作</span></div><figure class="usage-figure"><a href="https://pdf-export.local/attachment/image-1.png"><img src="素材图片/屏幕截图 2026-12-08 131050.png" width="1880" height="1079" alt="《奶蛙的圣诞礼物》剧本与分镜草稿，列出八个镜头的时间、景别、画面与声音"></a><figcaption><span>剧本与分镜草稿 ·《奶蛙的圣诞礼物》</span><a href="https://pdf-export.local/attachment/image-1.png">查看原图 ↗</a></figcaption></figure><div class="pdf-footer"><span>俞文涛 / 作品集</span><span>08 / 16</span></div></section>
+<section class="sheet usage-details-page usage-image-page" id="pdf-drama-scene" data-title="AI 短剧制作 / 根据分镜描述生成场景画面"><div class="pdf-page-head"><a class="wordmark" href="#pdf-cover">WT<span>®</span></a><span>AI 短剧制作</span></div><figure class="usage-figure"><a href="https://pdf-export.local/attachment/image-3.png"><img src="素材图片/屏幕截图 2026-12-08 132813.png" width="1451" height="732" alt="根据镜头描述生成的圣诞夜场景，角色手捧鲜花与礼物站在街边"></a><figcaption><span>根据分镜描述生成场景画面</span><a href="https://pdf-export.local/attachment/image-3.png">查看原图 ↗</a></figcaption></figure><div class="pdf-footer"><span>俞文涛 / 作品集</span><span>09 / 16</span></div></section>
+<section class="sheet usage-details-page usage-image-page" id="pdf-drama-editing" data-title="AI 短剧制作 / 后期剪辑实拍 · 镜头、字幕与声音的时间线编排"><div class="pdf-page-head"><a class="wordmark" href="#pdf-cover">WT<span>®</span></a><span>AI 短剧制作</span></div><figure class="usage-figure"><a href="https://pdf-export.local/attachment/image-5.jpg"><img src="素材图片/3c37fa775fe6f44d48d09c5aafac0510.jpg" width="1170" height="1105" alt="后期剪辑工作区实拍，多段视频素材与字幕、音频排列在时间线上"></a><figcaption><span>后期剪辑实拍 · 镜头、字幕与声音的时间线编排</span><a href="https://pdf-export.local/attachment/image-5.jpg">查看原图 ↗</a></figcaption></figure><div class="pdf-footer"><span>俞文涛 / 作品集</span><span>10 / 16</span></div></section>
+<section class="sheet usage-details-page usage-image-page" id="pdf-study-04" data-title="Motion Study 04 · 图书馆分镜 / 分镜设定 · 角色参考、运镜与对白"><div class="pdf-page-head"><a class="wordmark" href="#pdf-cover">WT<span>®</span></a><span>Motion Study 04 · 图书馆分镜</span></div><figure class="usage-figure"><a href="https://pdf-export.local/attachment/image-6.png"><img src="素材图片/屏幕截图 2026-12-11 164701.png" width="2113" height="1347" alt="即梦输入框中引用林晚和周然的角色三视图，写入图书馆开场的景别、推进运镜和对白"></a><figcaption><span>分镜设定 · 角色参考、运镜与对白</span><a href="https://pdf-export.local/attachment/image-6.png">查看原图 ↗</a></figcaption></figure><div class="pdf-footer"><span>俞文涛 / 作品集</span><span>11 / 16</span></div></section>
+<section class="sheet usage-details-page usage-image-page gallery-end" id="pdf-study-04-shot" data-title="Motion Study 04 · 图书馆分镜 / 镜头生成 · 图书馆窗前的双人镜头"><div class="pdf-page-head"><a class="wordmark" href="#pdf-cover">WT<span>®</span></a><span>Motion Study 04 · 图书馆分镜</span></div><figure class="usage-figure"><a href="https://pdf-export.local/attachment/image-7.png"><img src="素材图片/屏幕截图 2026-12-11 170154.png" width="1513" height="1049" alt="即梦生成的十秒片段预览，林晚和周然并肩坐在图书馆窗前，阳光洒在书桌上"></a><figcaption><span>镜头生成 · 图书馆窗前的双人镜头</span><a href="https://pdf-export.local/attachment/image-7.png">查看原图 ↗</a></figcaption></figure><div class="usage-return"><a class="pill-button" href="#pdf-work">返回影像作品 ↗</a></div><footer class="site-footer"><a class="wordmark" href="#pdf-cover">WT<span>®</span></a><span>© 2026 YU WENTAO</span><a href="#pdf-drama">回到顶部 ↑</a></footer><div class="pdf-footer"><span>俞文涛 / 作品集</span><span>12 / 16</span></div></section>
+<section class="sheet usage-details-page usage-image-page usage-first-page" id="pdf-usage-0" data-title="更多 · 使用详情 / 个人作品集页面设计"><header class="nav"><a class="wordmark" href="#pdf-cover">WT<span>®</span></a><a class="usage-back" href="#pdf-approach">← 返回工具</a></header><section class="usage-intro"><div class="section-label"><span>TOOLS &amp; SKILLS</span><span>使用记录</span></div><h1>使用<span>详情</span></h1><p>点击图片可查看原图与操作细节。</p></section><figure class="usage-figure"><a href="https://pdf-export.local/attachment/image-0.png"><img src="素材图片/屏幕截图 2026-12-08 130725.png" width="2542" height="1456" alt="个人作品集首页，蓝白渐变的抽象视觉与页面排版"></a><figcaption><span>个人作品集页面设计</span><a href="https://pdf-export.local/attachment/image-0.png">查看原图 ↗</a></figcaption></figure><div class="pdf-footer"><span>俞文涛 / 作品集</span><span>13 / 16</span></div></section>
+<section class="sheet usage-details-page usage-image-page" id="pdf-usage-1" data-title="更多 · 使用详情 / AI 影像作品展示 · 早期页面"><div class="pdf-page-head"><a class="wordmark" href="#pdf-cover">WT<span>®</span></a><span>更多 · 使用详情</span></div><figure class="usage-figure"><a href="https://pdf-export.local/attachment/image-2.png"><img src="素材图片/屏幕截图 2026-12-08 131245.png" width="2258" height="1338" alt="作品集中的三个 AI 影像作品及视频展示界面"></a><figcaption><span>AI 影像作品展示 · 早期页面</span><a href="https://pdf-export.local/attachment/image-2.png">查看原图 ↗</a></figcaption></figure><div class="pdf-footer"><span>俞文涛 / 作品集</span><span>14 / 16</span></div></section>
+<section class="sheet usage-details-page usage-image-page" id="pdf-usage-2" data-title="更多 · 使用详情 / GitHub · Agent 工作流项目"><div class="pdf-page-head"><a class="wordmark" href="#pdf-cover">WT<span>®</span></a><span>更多 · 使用详情</span></div><figure class="usage-figure"><a href="https://pdf-export.local/attachment/image-4.png"><img src="素材图片/屏幕截图 2026-12-08 133145.png" width="2424" height="1416" alt="GitHub 上的 icm-architect 项目页面，展示 Agent 工作流相关的仓库文件与说明"></a><figcaption><span>GitHub · Agent 工作流项目</span><a href="https://pdf-export.local/attachment/image-4.png">查看原图 ↗</a></figcaption></figure><div class="pdf-footer"><span>俞文涛 / 作品集</span><span>15 / 16</span></div></section>
+<section class="sheet usage-details-page usage-image-page gallery-end" id="pdf-usage-3" data-title="更多 · 使用详情 / 作品集网页更新 · Codex 与 Git"><div class="pdf-page-head"><a class="wordmark" href="#pdf-cover">WT<span>®</span></a><span>更多 · 使用详情</span></div><figure class="usage-figure"><a href="https://pdf-export.local/attachment/image-8.png"><img src="素材图片/屏幕截图 2026-12-08 155424.png" width="2559" height="1600" alt="左侧是 Codex 调整作品集页面的对话，右侧是 Git 终端中的修改、提交和推送记录"></a><figcaption><span>作品集网页更新 · Codex 与 Git</span><a href="https://pdf-export.local/attachment/image-8.png">查看原图 ↗</a></figcaption></figure><div class="usage-return"><a class="pill-button" href="#pdf-approach">返回工具 ↗</a></div><footer class="site-footer"><a class="wordmark" href="#pdf-cover">WT<span>®</span></a><span>© 2026 YU WENTAO</span><a href="#pdf-usage-0">回到顶部 ↑</a></footer><div class="pdf-footer"><span>俞文涛 / 作品集</span><span>16 / 16</span></div></section>
+</body></html>

@@ -1,0 +1,140 @@
+{
+  "pages": [
+    {
+      "id": "pdf-cover",
+      "title": "视觉入口"
+    },
+    {
+      "id": "pdf-hero",
+      "title": "作品集"
+    },
+    {
+      "id": "pdf-about",
+      "title": "关于我"
+    },
+    {
+      "id": "pdf-work",
+      "title": "AI 影像作品"
+    },
+    {
+      "id": "pdf-approach",
+      "title": "我的优势与工具"
+    },
+    {
+      "id": "pdf-contact",
+      "title": "联系与简历"
+    },
+    {
+      "id": "pdf-drama",
+      "title": "AI 短剧制作"
+    },
+    {
+      "id": "pdf-drama-images",
+      "title": "AI 短剧制作 / 剧本与分镜草稿 ·《奶蛙的圣诞礼物》"
+    },
+    {
+      "id": "pdf-drama-scene",
+      "title": "AI 短剧制作 / 根据分镜描述生成场景画面"
+    },
+    {
+      "id": "pdf-drama-editing",
+      "title": "AI 短剧制作 / 后期剪辑实拍 · 镜头、字幕与声音的时间线编排"
+    },
+    {
+      "id": "pdf-study-04",
+      "title": "Motion Study 04 · 图书馆分镜 / 分镜设定 · 角色参考、运镜与对白"
+    },
+    {
+      "id": "pdf-study-04-shot",
+      "title": "Motion Study 04 · 图书馆分镜 / 镜头生成 · 图书馆窗前的双人镜头"
+    },
+    {
+      "id": "pdf-usage-0",
+      "title": "更多 · 使用详情 / 个人作品集页面设计"
+    },
+    {
+      "id": "pdf-usage-1",
+      "title": "更多 · 使用详情 / AI 影像作品展示 · 早期页面"
+    },
+    {
+      "id": "pdf-usage-2",
+      "title": "更多 · 使用详情 / GitHub · Agent 工作流项目"
+    },
+    {
+      "id": "pdf-usage-3",
+      "title": "更多 · 使用详情 / 作品集网页更新 · Codex 与 Git"
+    }
+  ],
+  "attachmentFiles": [
+    {
+      "key": "resume.docx",
+      "file": "俞文涛简历.docx",
+      "name": "俞文涛简历.docx"
+    },
+    {
+      "key": "video-1.mp4",
+      "file": "motion/1.mp4",
+      "name": "Motion Study 01.mp4"
+    },
+    {
+      "key": "video-2.mp4",
+      "file": "motion/2.mp4",
+      "name": "Motion Study 02.mp4"
+    },
+    {
+      "key": "video-3.mp4",
+      "file": "motion/3.mp4",
+      "name": "Motion Study 03.mp4"
+    },
+    {
+      "key": "image-0.png",
+      "file": "素材图片/屏幕截图 2026-12-08 130725.png",
+      "name": "屏幕截图 2026-12-08 130725.png"
+    },
+    {
+      "key": "image-1.png",
+      "file": "素材图片/屏幕截图 2026-12-08 131050.png",
+      "name": "屏幕截图 2026-12-08 131050.png"
+    },
+    {
+      "key": "image-2.png",
+      "file": "素材图片/屏幕截图 2026-12-08 131245.png",
+      "name": "屏幕截图 2026-12-08 131245.png"
+    },
+    {
+      "key": "image-3.png",
+      "file": "素材图片/屏幕截图 2026-12-08 132813.png",
+      "name": "屏幕截图 2026-12-08 132813.png"
+    },
+    {
+      "key": "image-4.png",
+      "file": "素材图片/屏幕截图 2026-12-08 133145.png",
+      "name": "屏幕截图 2026-12-08 133145.png"
+    },
+    {
+      "key": "image-5.jpg",
+      "file": "素材图片/3c37fa775fe6f44d48d09c5aafac0510.jpg",
+      "name": "3c37fa775fe6f44d48d09c5aafac0510.jpg"
+    },
+    {
+      "key": "video-4.mp4",
+      "file": "motion/4.mp4",
+      "name": "Motion Study 04.mp4"
+    },
+    {
+      "key": "image-6.png",
+      "file": "素材图片/屏幕截图 2026-12-11 164701.png",
+      "name": "屏幕截图 2026-12-11 164701.png"
+    },
+    {
+      "key": "image-7.png",
+      "file": "素材图片/屏幕截图 2026-12-11 170154.png",
+      "name": "屏幕截图 2026-12-11 170154.png"
+    },
+    {
+      "key": "image-8.png",
+      "file": "素材图片/屏幕截图 2026-12-08 155424.png",
+      "name": "屏幕截图 2026-12-08 155424.png"
+    }
+  ]
+}
