@@ -3,33 +3,32 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f8ff">
+  <meta name="theme-color" content="#1b110c">
   <title>AI 短剧制作 — 俞文涛</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="short-drama-page">
-  <header class="nav drama-nav">
-    <a class="wordmark" href="index.html" aria-label="俞文涛首页">WT<span>®</span></a>
-    <a class="drama-back" href="portfolio.html#work"><span aria-hidden="true">←</span> 返回作品</a>
+  <header class="nav">
+    <a class="back" href="portfolio.html#work">←　返回作品</a>
+    <a class="wordmark" href="portfolio.html">Yu Wentao</a>
   </header>
-
-  <main class="section-wrap drama-main">
-    <section class="drama-intro" aria-labelledby="drama-title">
-      <div class="section-label"><span>作品 / 制作详情</span><span>CREATIVE PROCESS</span></div>
-      <h1 id="drama-title">AI 短剧<span>制作</span></h1>
-      <p>用 AI 辅助剧本与分镜创作，再通过视频模型生成镜头片段，<br>最后完成剪辑、声音与字幕，串联一部短剧的制作过程。</p>
-      <nav class="drama-process" aria-label="制作流程">
-        <a href="#script">剧本创作</a>
-        <a href="#storyboard">生成分镜</a>
-        <a href="#generation">片段生成</a>
-        <a href="#editing">后期剪辑</a>
+  <main>
+    <section class="screen storyboard" id="top" aria-labelledby="drama-title">
+      <img src="assets/cinema/story.webp" alt="《奶蛙的圣诞礼物》分镜示意图" width="1672" height="941" fetchpriority="high">
+      <div class="story-title">
+        <p>奶蛙的圣诞礼物</p>
+        <h1 id="drama-title">分镜手稿</h1>
+      </div>
+      <nav class="chapters" aria-label="制作流程">
+        <a href="#script">剧本</a>
+        <a href="#storyboard" aria-current="step">分镜</a>
+        <a href="#generation">生成</a>
+        <a href="#editing">剪辑</a>
       </nav>
+      <a class="full-image" href="assets/cinema/story.webp" target="_blank" rel="noopener">查看原图 ↗</a>
     </section>
-
-    <div class="drama-content">
+    <div class="section-wrap process">
+      <div class="section-label"><span>奶蛙的圣诞礼物</span><span>CREATIVE PROCESS</span></div>
       <section class="drama-workflow" aria-label="短剧制作的四个步骤">
         <ol class="drama-steps">
           <li id="script">
@@ -71,38 +70,38 @@
         </a>
         <figcaption><span>后期剪辑实拍 · 镜头、字幕与声音的时间线编排</span><a href="素材图片/3c37fa775fe6f44d48d09c5aafac0510.jpg" target="_blank" rel="noopener">查看原图 <span aria-hidden="true">↗</span></a></figcaption>
       </figure>
-    </div>
 
-    <section class="study-process" id="study-04" aria-labelledby="study-04-title">
-      <div class="study-heading">
-        <h2 id="study-04-title">Motion Study 04 · 图书馆分镜</h2>
-        <a class="study-details" href="portfolio.html#motion-study-04">观看成片 ↗</a>
-      </div>
-      <div class="drama-gallery">
-        <figure class="drama-figure">
-          <a href="素材图片/屏幕截图 2026-12-11 164701.png" target="_blank" rel="noopener" aria-label="查看图书馆分镜设定原图（新窗口）">
-            <img src="素材图片/屏幕截图 2026-12-11 164701.png" width="2113" height="1347" alt="即梦输入框中引用林晚和周然的角色三视图，写入图书馆开场的景别、推进运镜和对白" loading="lazy">
-          </a>
-          <figcaption><span>分镜设定 · 角色参考、运镜与对白</span><a href="素材图片/屏幕截图 2026-12-11 164701.png" target="_blank" rel="noopener">查看原图 <span aria-hidden="true">↗</span></a></figcaption>
-        </figure>
-        <figure class="drama-figure">
-          <a href="素材图片/屏幕截图 2026-12-11 170154.png" target="_blank" rel="noopener" aria-label="查看图书馆镜头生成结果原图（新窗口）">
-            <img src="素材图片/屏幕截图 2026-12-11 170154.png" width="1513" height="1049" alt="即梦生成的十秒片段预览，林晚和周然并肩坐在图书馆窗前，阳光洒在书桌上" loading="lazy">
-          </a>
-          <figcaption><span>镜头生成 · 图书馆窗前的双人镜头</span><a href="素材图片/屏幕截图 2026-12-11 170154.png" target="_blank" rel="noopener">查看原图 <span aria-hidden="true">↗</span></a></figcaption>
-        </figure>
-      </div>
-    </section>
+      <section class="study-process" id="study-04" aria-labelledby="study-04-title">
+        <div class="study-heading">
+          <h2 id="study-04-title">图书馆窗前 · 分镜</h2>
+          <a class="study-details" href="portfolio.html#motion-study-04">观看成片 ↗</a>
+        </div>
+        <div class="drama-gallery">
+          <figure class="drama-figure">
+            <a href="素材图片/屏幕截图 2026-12-11 164701.png" target="_blank" rel="noopener" aria-label="查看图书馆分镜设定原图（新窗口）">
+              <img src="素材图片/屏幕截图 2026-12-11 164701.png" width="2113" height="1347" alt="即梦输入框中引用林晚和周然的角色三视图，写入图书馆开场的景别、推进运镜和对白" loading="lazy">
+            </a>
+            <figcaption><span>分镜设定 · 角色参考、运镜与对白</span><a href="素材图片/屏幕截图 2026-12-11 164701.png" target="_blank" rel="noopener">查看原图 <span aria-hidden="true">↗</span></a></figcaption>
+          </figure>
+          <figure class="drama-figure">
+            <a href="素材图片/屏幕截图 2026-12-11 170154.png" target="_blank" rel="noopener" aria-label="查看图书馆镜头生成结果原图（新窗口）">
+              <img src="素材图片/屏幕截图 2026-12-11 170154.png" width="1513" height="1049" alt="即梦生成的十秒片段预览，林晚和周然并肩坐在图书馆窗前，阳光洒在书桌上" loading="lazy">
+            </a>
+            <figcaption><span>镜头生成 · 图书馆窗前的双人镜头</span><a href="素材图片/屏幕截图 2026-12-11 170154.png" target="_blank" rel="noopener">查看原图 <span aria-hidden="true">↗</span></a></figcaption>
+          </figure>
+        </div>
+      </section>
 
-    <div class="drama-return">
-      <a class="pill-button" href="portfolio.html#work">返回影像作品 <span aria-hidden="true">↗</span></a>
+      <div class="drama-return">
+        <a class="pill-button" href="portfolio.html#work">返回影像作品 <span aria-hidden="true">↗</span></a>
+      </div>
     </div>
   </main>
-
   <footer class="site-footer">
-    <a class="wordmark" href="index.html">WT<span>®</span></a>
+    <a class="wordmark" href="portfolio.html">Yu Wentao</a>
     <span>© 2026 YU WENTAO</span>
-    <a href="#drama-title">回到顶部 ↑</a>
+    <a href="#top">回到顶部 ↑</a>
   </footer>
+  <script src="script.js"></script>
 </body>
 </html>
